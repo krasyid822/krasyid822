@@ -6,14 +6,14 @@
 |:---|:---|:---|
 | **External Merged PRs** | `0 PRs` | Seluruh PR *merged* di repositori luar (sepanjang masa) |
 | **Code Reviews Performed** | `1 Reviews` | Audit & tinjauan kode terhadap kontributor lain |
-| **Refactoring Ratio** | `56.6%` (`-4,054,261` / `+7,164,047` baris) | Seluruh riwayat baris kode dari `81` repo terkomputasi |
-| **Commit Message Hygiene** | `65.7%` | Dari **100% seluruh `1,684` commit** di `81` repo aktif |
+| **Refactoring Ratio** | `56.5%` (`-4,057,278` / `+7,180,973` baris) | Seluruh riwayat baris kode dari `81` repo terkomputasi |
+| **Commit Message Hygiene** | `65.9%` | Dari **100% seluruh `1,697` commit** di `81` repo aktif |
 | **Repo dengan CI/CD Aktif** | `15 dari 81 repo` `███░░░░░░░░░░░░░░░░░` | Otomasi *pipeline* (`.github/workflows`) |
 | **Repo dengan Struktur Test** | `19 dari 81 repo` `████░░░░░░░░░░░░░░░░` | Keberadaan direktori `test/`, `tests/`, `__tests__/`, atau `spec/` |
 
 ### ⚠️ Temuan Audit & Anomali Repositori (Perlu Perhatian)
-- **`static-web-tools`**: Terdeteksi *bulk/giant commit* (`+20,183` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
 - **`ukmipolmed.xo.je`**: Terdeteksi *bulk/giant commit* (`+33,107` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
+- **`static-web-tools`**: Terdeteksi *bulk/giant commit* (`+20,183` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
 - **`local_html_transfer`**: Terdeteksi *bulk/giant commit* (`+91,712` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
 - **`auto_reply`**: Terdeteksi *bulk/giant commit* (`+16,619` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
 - **`photobooth`**: Terdeteksi *bulk/giant commit* (`+85,336` baris dalam satu siklus) — indikasi file auto-generated, dataset, atau kode tanpa pemecahan atomik.
@@ -42,5 +42,5 @@
 Banyak *bulk/giant commit* terjadi karena saat memulai proyek baru saya sering tidak melakukan `git init` lebih awal (fokus pada uji ide terlebih dahulu), lalu saat proyek dianggap cukup stabil baru di-backup ke GitHub sekaligus dalam satu commit besar. Saya juga kadang bekerja pada source code yang sudah jadi, kemudian melakukan beberapa pembaruan dan mengunggahnya sebagai backup ke repo GitHub. Oleh karena itu, lonjakan baris kode dalam satu siklus commit biasanya merupakan hasil backup massal, bukan indikasi kode tanpa pemecahan atomik.
 
 
-*Audit populasi penuh (**100% dari 81 repositori orisinal** & **1,684 commit**) dijalankan otomatis via GitHub API pada `2026-11-30 07:55 UTC`*
+*Audit populasi penuh (**100% dari 81 repositori orisinal** & **1,697 commit**) dijalankan otomatis via GitHub API pada `2026-12-01 15:50 UTC`*
 <!-- AUDIT_END -->
