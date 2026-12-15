@@ -6,9 +6,9 @@
 |:---|:---|:---|
 | **External Merged PRs** | `0 PRs` | Seluruh PR *merged* di repositori luar (sepanjang masa) |
 | **Code Reviews Performed** | `1 Reviews` | Audit & tinjauan kode terhadap kontributor lain |
-| **Refactoring Ratio** | `56.2%` (`-4,063,473` / `+7,233,400` baris) | Seluruh riwayat baris kode dari `85` repo terkomputasi |
-| **Commit Message Hygiene** | `65.5%` | Dari **100% seluruh `1,746` commit** di `85` repo aktif |
-| **Repo dengan CI/CD Aktif** | `16 dari 85 repo` `███░░░░░░░░░░░░░░░░░` | Otomasi *pipeline* (`.github/workflows`) |
+| **Refactoring Ratio** | `56.1%` (`-4,063,818` / `+7,239,263` baris) | Seluruh riwayat baris kode dari `85` repo terkomputasi |
+| **Commit Message Hygiene** | `65.6%` | Dari **100% seluruh `1,751` commit** di `85` repo aktif |
+| **Repo dengan CI/CD Aktif** | `17 dari 85 repo` `████░░░░░░░░░░░░░░░░` | Otomasi *pipeline* (`.github/workflows`) |
 | **Repo dengan Struktur Test** | `19 dari 85 repo` `████░░░░░░░░░░░░░░░░` | Keberadaan direktori `test/`, `tests/`, `__tests__/`, atau `spec/` |
 
 ### ⚠️ Temuan Audit & Anomali Repositori (Perlu Perhatian)
@@ -42,5 +42,5 @@
 Banyak *bulk/giant commit* terjadi karena saat memulai proyek baru saya sering tidak melakukan `git init` lebih awal (fokus pada uji ide terlebih dahulu), lalu saat proyek dianggap cukup stabil baru di-backup ke GitHub sekaligus dalam satu commit besar. Saya juga kadang bekerja pada source code yang sudah jadi, kemudian melakukan beberapa pembaruan dan mengunggahnya sebagai backup ke repo GitHub. Oleh karena itu, lonjakan baris kode dalam satu siklus commit biasanya merupakan hasil backup massal, bukan indikasi kode tanpa pemecahan atomik.
 
 
-*Audit populasi penuh (**100% dari 85 repositori orisinal** & **1,746 commit**) dijalankan otomatis via GitHub API pada `2026-12-14 13:49 UTC`*
+*Audit populasi penuh (**100% dari 85 repositori orisinal** & **1,751 commit**) dijalankan otomatis via GitHub API pada `2026-12-15 19:25 UTC`*
 <!-- AUDIT_END -->
